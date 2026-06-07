@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: razorpay
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/razorpayDb
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
